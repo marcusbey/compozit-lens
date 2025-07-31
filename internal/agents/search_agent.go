@@ -320,7 +320,7 @@ func (sa *SearchAgent) formatCriteriaForPrompt(criteria map[string]interface{}) 
 }
 
 // errorResponse creates an error response
-func (sa *SearchAgent) errorResponse(requestID, error string) *AgentResponse {
+func (sa *SearchAgent) errorResponse(requestID, error string) (*AgentResponse, error) {
 	return &AgentResponse{
 		ID:        "",
 		AgentID:   sa.GetID(),
@@ -328,5 +328,5 @@ func (sa *SearchAgent) errorResponse(requestID, error string) *AgentResponse {
 		Success:   false,
 		Error:     error,
 		Timestamp: time.Now(),
-	}
+	}, nil
 }

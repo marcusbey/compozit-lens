@@ -42,7 +42,7 @@ func (cs *ChatService) ProcessMessage(sessionID uuid.UUID, message string, langu
 	}
 
 	// Get search agents
-	searchAgents := cs.agentRegistry.GetByType(agents.SearchAgent)
+	searchAgents := cs.agentRegistry.GetByType(agents.SearchAgentType)
 	if len(searchAgents) == 0 {
 		return nil, fmt.Errorf("no search agents available")
 	}

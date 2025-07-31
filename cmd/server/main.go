@@ -2,7 +2,6 @@ package main
 
 import (
 	"log"
-	"os"
 
 	"compozit-spot/internal/config"
 	"compozit-spot/internal/database"
