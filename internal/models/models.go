@@ -162,7 +162,15 @@ type APIError struct {
 // Meta represents metadata for API responses
 type Meta struct {
 	Total  int `json:"total,omitempty"`
+	Count  int `json:"count,omitempty"`
 	Limit  int `json:"limit,omitempty"`
 	Offset int `json:"offset,omitempty"`
 	Page   int `json:"page,omitempty"`
+}
+
+// GeoJSONFeature represents a GeoJSON feature
+type GeoJSONFeature struct {
+	Type       string                 `json:"type"`
+	Geometry   map[string]interface{} `json:"geometry"`
+	Properties map[string]interface{} `json:"properties"`
 }

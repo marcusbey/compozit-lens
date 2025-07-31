@@ -1,6 +1,7 @@
 package database
 
 import (
+	"context"
 	"database/sql"
 	"log"
 
@@ -37,7 +38,7 @@ func ConnectRedis(redisURL string) *redis.Client {
 	client := redis.NewClient(opts)
 	
 	// Test the connection
-	ctx := client.Context()
+	ctx := context.Background()
 	if err := client.Ping(ctx).Err(); err != nil {
 		log.Printf("Failed to connect to Redis: %v", err)
 	} else {

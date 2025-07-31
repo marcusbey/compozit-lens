@@ -16,10 +16,10 @@ import (
 type AgentType string
 
 const (
-	SearchAgent   AgentType = "search"
-	PropertyAgent AgentType = "property"
-	MapAgent      AgentType = "map"
-	InsightAgent  AgentType = "insight"
+	SearchAgentType   AgentType = "search"
+	PropertyAgentType AgentType = "property"
+	MapAgentType      AgentType = "map"
+	InsightAgentType  AgentType = "insight"
 )
 
 // Agent interface defines the common functionality for all agents

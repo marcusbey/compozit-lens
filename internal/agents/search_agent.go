@@ -19,7 +19,7 @@ type SearchAgent struct {
 // NewSearchAgent creates a new search agent
 func NewSearchAgent(claudeClient *claude.Client, bus AgentBus) *SearchAgent {
 	return &SearchAgent{
-		BaseAgent: NewBaseAgent(SearchAgent, claudeClient, bus),
+		BaseAgent: NewBaseAgent(SearchAgentType, claudeClient, bus),
 	}
 }
 
